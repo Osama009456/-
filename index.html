@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة العافية - حجوزات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">عيادة العافية</div>
+            <nav>
+                <a href="#hero-section" class="nav-link active">نحن</a>
+                <a href="#services-section" class="nav-link">خدماتنا</a>
+                <a href="#booking-section" class="nav-link">حجز موعد</a>
+                <a href="#mobile-clinic-section" class="nav-link">العيادة المتنقلة</a>
+                <a href="#contact-section" class="nav-link">تواصل معنا</a>
+                <a href="#location-section" class="nav-link">موقعنا</a>
+            </nav>
+        </header>
+
+        <main class="content">
+            <section id="hero-section" class="content-section">
+                <h1>من نحن</h1>
+                <p>نحن عيادة العافية، نفخر بتقديم خدمات طبية متكاملة منذ عام 1999. نلتزم بأعلى معايير الجودة والرعاية، مستخدمين أحدث التقنيات الطبية وفريقًا من الأطباء والممرضين المحترفين لضمان صحتكم وراحتكم.</p>
+                <a href="#booking-section" class="cta-button">احجز موعدك الآن</a>
+            </section>
+
+            <section id="services-section" class="content-section">
+                <h2>خدماتنا</h2>
+                <div class="services-grid">
+                    <div class="service-card" data-target="general-detail-section">
+                        <h3>استشارة عامة</h3>
+                    </div>
+                    <div class="service-card" data-target="dental-detail-section">
+                        <h3>طب الأسنان</h3>
+                    </div>
+                    <div class="service-card" data-target="gynecology-detail-section">
+                        <h3>طب نسائي</h3>
+                    </div>
+                    <div class="service-card" data-target="pediatrics-detail-section">
+                        <h3>طب أطفال</h3>
+                    </div>
+                    <div class="service-card" data-target="ophthalmology-detail-section">
+                        <h3>طب عيون</h3>
+                    </div>
+                    <div class="service-card" data-target="labs-detail-section">
+                        <h3>مختبر تحاليل</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section id="booking-section" class="content-section">
+                <h2>حجز موعد</h2>
+                <div class="booking-location">
+                    <label><input type="radio" name="location" value="clinic" checked> في العيادة</label>
+                    <label><input type="radio" name="location" value="mobile"> زيارة منزلية (العيادة المتنقلة)</label>
+                </div>
+                <form class="booking-form">
+                    <input type="text" id="full-name" placeholder="الاسم الكامل" required>
+                    <input type="tel" id="phone-number" placeholder="رقم الهاتف" required maxlength="10">
+                    <select id="service-select" required>
+                        <option value="" disabled selected>اختر الخدمة المطلوبة</option>
+                        <option value="general">استشارة عامة</option>
+                        <option value="dental">طب الأسنان</option>
+                        <option value="gynecology">طب نسائي</option>
+                        <option value="pediatrics">طب أطفال</option>
+                        <option value="ophthalmology">طب عيون</option>
+                        <option value="labs">مختبر تحاليل</option>
+                    </select>
+                    <div class="time-slots">
+                        <select id="day-select" required>
+                            <option value="" disabled selected>اختر اليوم</option>
+                            <option value="sunday">الأحد</option>
+                            <option value="monday">الاثنين</option>
+                            <option value="tuesday">الثلاثاء</option>
+                            <option value="wednesday">الأربعاء</option>
+                            <option value="thursday">الخميس</option>
+                        </select>
+                        <select id="time-select" required>
+                            <option value="" disabled selected>اختر الساعة</option>
+                            <option value="08:00">08:00 صباحًا</option>
+                            <option value="09:00">09:00 صباحًا</option>
+                            <option value="10:00">10:00 صباحًا</option>
+                            <option value="11:00">11:00 صباحًا</option>
+                            <option value="12:00">12:00 ظهرًا</option>
+                            <option value="13:00">01:00 مساءً</option>
+                            <option value="14:00">02:00 مساءً</option>
+                            <option value="15:00">03:00 مساءً</option>
+                            <option value="16:00">04:00 مساءً</option>
+                        </select>
+                    </div>
+                    <button type="submit">تأكيد الحجز</button>
+                </form>
+            </section>
+
+            <section id="mobile-clinic-section" class="content-section">
+                <h2>العيادة المتنقلة</h2>
+                <p class="service-description">إيمانًا منا بحق الجميع في الحصول على الرعاية الصحية، نقدم خدمة "العيادة المتنقلة". هذه الخدمة مخصصة لخدمة كبار السن، وأصحاب الحالات المزمنة، وكل من يصعب عليه الوصول إلى العيادة. يصل فريقنا الطبي المجهز إلى منزلكم لتقديم الاستشارات، إجراء الفحوصات، وسحب العينات بكل راحة وأمان.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>دكتور عام: [اسم الدكتور]</p>
+                    <p>فني تحاليل: [اسم الفني]</p>
+                </div>
+            </section>
+
+            <section id="contact-section" class="content-section">
+                <h2>تواصل معنا</h2>
+                <p>للاستفسارات، يمكنكم التواصل معنا عبر الهاتف أو متابعتنا على منصات التواصل الاجتماعي.</p>
+                <p class="phone-number"><strong>+962 7 9123 4567</strong></p>
+                <div class="social-links">
+                    <a href="#" target="_blank" class="social-link" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                    </a>
+                    <a href="#" target="_blank" class="social-link" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                </div>
+            </section>
+
+            <section id="general-detail-section" class="content-section service-detail-section">
+                <button class="back-button">→ العودة</button>
+                <h2>تفاصيل الاستشارة العامة</h2>
+                <p class="service-description">في قسم الاستشارات العامة، نؤمن بأن التشخيص الدقيق هو حجر الأساس للعلاج الناجح. يقوم فريقنا من الأطباء ذوي الخبرة بإجراء فحص شامل، والاستماع بعناية لتاريخك الصحي، وتقديم خطط علاجية ومتابعة دورية للحالات المزمنة والحادة، مع التركيز على الطب الوقائي لتجنب الأمراض المستقبلية.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>الدكتور [اسم الدكتور]</p>
+                </div>
+            </section>
+
+            <section id="dental-detail-section" class="content-section service-detail-section">
+                <button class="back-button">→ العودة</button>
+                <h2>تفاصيل طب الأسنان</h2>
+                <p class="service-description">تقدم عيادة الأسنان لدينا مجموعة متكاملة من الخدمات باستخدام أحدث الأجهزة الرقمية. تشمل خدماتنا تجميل الأسنان (ابتسامة هوليود، تبييض بالليزر)، علاج الجذور، التركيبات الثابتة والمتحركة، زراعة الأسنان، وتقويم الأسنان الشفاف والمعدني لجميع الأعمار.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>الدكتور [اسم الدكتور]</p>
+                </div>
+            </section>
+
+            <section id="gynecology-detail-section" class="content-section service-detail-section">
+                <button class="back-button">→ العودة</button>
+                <h2>تفاصيل طب النساء</h2>
+                <p class="service-description">نقدم رعاية صحية متكاملة للمرأة تشمل جميع مراحل حياتها. من متابعة الحمل بالسونار ثلاثي ورباعي الأبعاد، والكشف المبكر عن سرطان عنق الرحم، إلى تنظيم الأسرة وتقديم الاستشارات حول صحة المرأة الإنجابية، فريقنا متخصص في توفير بيئة آمنة وداعمة.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>الدكتورة [اسم الدكتورة]</p>
+                </div>
+            </section>
+
+            <section id="pediatrics-detail-section" class="content-section service-detail-section">
+                <button class="back-button">→ العودة</button>
+                <h2>تفاصيل طب الأطفال</h2>
+                <p class="service-description">صحة طفلك هي أولويتنا. عيادتنا مصممة لتكون بيئة مريحة ومرحبة بالأطفال، ونقدم خدمات شاملة تتضمن جدول التطعيمات الوطني، متابعة دقيقة للنمو والتطور الذهني والجسدي، وتقديم استشارات تغذية متخصصة، بالإضافة إلى علاج كافة أمراض الأطفال.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>الدكتور [اسم الدكتور]</p>
+                </div>
+            </section>
+
+            <section id="ophthalmology-detail-section" class="content-section service-detail-section">
+                <button class="back-button">→ العودة</button>
+                <h2>تفاصيل طب العيون</h2>
+                <p class="service-description">باستخدام أحدث أجهزة فحص الشبكية والقرنية، نقدم تشخيصًا دقيقًا لأمراض العيون مثل اعتلال الشبكية السكري، الماء الأزرق (الجلوكوما)، والماء الأبيض (الساد). كما نوفر حلولاً متقدمة لتصحيح النظر، بما في ذلك وصفات النظارات الطبية والعدسات اللاصقة.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>الدكتور [اسم الدكتور]</p>
+                </div>
+            </section>
+
+            <section id="labs-detail-section" class="content-section service-detail-section">
+                <button class="back-button">→ العودة</button>
+                <h2>تفاصيل المختبر</h2>
+                <p class="service-description">يتميز مختبرنا بالدقة والسرعة في إصدار النتائج. نقوم بإجراء كافة التحاليل الطبية، بما في ذلك تحاليل الدم الشاملة، الهرمونات، دلالات الأورام، والفحوصات الجينية. نستخدم أنظمة مؤتمتة بالكامل لضمان أعلى مستويات الجودة والموثوقية.</p>
+                <div class="doctors-info">
+                    <h3>أطباؤنا في هذا القسم:</h3>
+                    <p>أخصائي المختبر: [اسم الأخصائي]</p>
+                </div>
+            </section>
+
+            <section id="location-section" class="content-section">
+                <h2>موقعنا</h2>
+                <p>بينما نعمل على تجهيز عيادتنا الجديدة، يسعدنا استقبالكم مؤقتًا في عيادة شريكة معروفة لضمان أفضل خدمة.</p> 
+                <p><strong>عيادات الدكتور مالك فياض، عبدون، عمان</strong></p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Dr.+Malek+Fayyad+Clinics,Amman" target="_blank" class="cta-button">افتح الخريطة (GPS)</a>
+            </section>
+        </main>
+    </div>
+
+    <script src="./renderer.js"></script>
+
+    <div id="confirmation-message" class="confirmation-popup">
+        <p>✅ تم تأكيد حجزك بنجاح!</p>
+        <p>سنتواصل معك قريبًا.</p>
+    </div>
+</body>
+</html>
